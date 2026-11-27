@@ -449,6 +449,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[MySQL](https://github.com/designcomputer/mysql_mcp_server)** - MySQL database integration with configurable access controls and schema inspection
 - **[Nanoleaf](https://github.com/srnetadmin/nanoleaf-mcp-server)** - Control Nanoleaf smart lights through MCP - turn on/off, adjust brightness, change colors, set effects, and discover devices
 - **[Netbird](https://github.com/aantti/mcp-netbird)** - List and analyze Netbird network peers, groups, policies, and more.
+- **[Newsatoshi Commons](https://github.com/theguysaccount/newsatoshi-commons)** - Zero-auth Rust MCP server (`35` tools; hosted at `https://commons.newsatoshi.org/mcp` and `npx` stdio bridge) for private `x402 v2` + `O(1)` SHA-256 PayWord paywalls, RFC-0028 `nsUSD` stablecoin verification, multi-chain EVM contract security audits, Bitcoin mempool fees, Lightning BOLT-11 decoding, Base Uniswap V3 quotes, and BTC/Lightning/Solana/EVM HTLC atomic swaps (`PolyForm-Noncommercial-1.0.0`).
 - **[Nextcloud Calendar](https://github.com/Cheffromspace/mcp-nextcloud-calendar)** - CalDAV Nectcloud calendar integration. Manage calendars, events, attendees, etc.
 - **[Nexus](https://github.com/adawalli/nexus)** - Web search server that integrates Perplexity Sonar models via OpenRouter API for real-time, context-aware search with citations
 - **[Nile Postgres](https://github.com/niledatabase/nile-mcp-server)** - Manage and query databases, tenants, users, auth using LLMs
