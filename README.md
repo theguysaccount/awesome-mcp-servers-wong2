@@ -198,6 +198,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Nebula-Block-Data/nebulablock-mcp-server](https://github.com/Nebula-Block-Data/nebulablock-mcp-server)** integrates with the fastmcp library to expose the full range of NebulaBlock API functionalities as accessible tools
 - **[Notion](https://github.com/makenotion/notion-mcp-server)** - Notion official MCP server
 - **[Notte](https://github.com/nottelabs/notte/tree/main/packages/notte-mcp)** - Leverage Notte Web AI agents & cloud browser sessions for scalable browser automation & scraping workflows
+- **[Newsatoshi Commons](https://github.com/theguysaccount/newsatoshi-commons)** - 46 zero-auth tools for multi-chain O(1) SHA-256 PayWords HTTP 402 micropayments (Base, Optimism, Arbitrum — 0% fee), 10-second zero-code Paywall reverse proxy (`newsatoshi-paywall`), 4-chain SHA-256 HTLC atomic swaps, Universal Payment URIs, Bitcoin AuxPoW merge-mining, and zero-API-key EVM/BTC/Lightning inspection (`https://commons.newsatoshi.org/mcp`).
 - **[Norman Finance](https://github.com/norman-finance/norman-mcp-server)** - MCP server for managing accounting and taxes with Norman Finance.
 - **[OceanBase](https://github.com/oceanbase/mcp-oceanbase)** - MCP Server for OceanBase database and its tools
 - **[Octagon](https://github.com/OctagonAI/octagon-mcp-server)** - Deliver real-time investment research with extensive private and public market data.
